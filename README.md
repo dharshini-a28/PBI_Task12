@@ -80,7 +80,49 @@ The dashboard includes five important KPI cards:
 - Includes average price, average engine size, highway MPG, horsepower, and total vehicles.
 
 ### 5. Brand Slicer
-- Interactive brand filter
+- Interactive brand filter.
+- Allows users to explore automobile data for selected manufacturers.
 
-- <img width="607" height="340" alt="Screenshot 2026-12-04 143457" src="https://github.com/user-attachments/assets/d424e343-fb0b-41cb-8a40-ffd5159669fd" />
-<img width="602" height="335" alt="Screenshot 2026-12-04 143309" src="https://github.com/user-attachments/assets/36e8bdc7-9e4e-4530-89b1-9fffc654e433" />
+- <img width="602" height="335" alt="Screenshot 2026-12-04 143309" src="https://github.com/user-attachments/assets/f7f983de-9a12-465a-98cf-14d6006196fa" />
+<img width="607" height="340" alt="Screenshot 2026-12-04 143457" src="https://github.com/user-attachments/assets/4c77d539-35b2-4085-8f52-54be55603536" />
+
+
+## ✨ Key Features
+
+- Five KPI cards for quick performance analysis.
+- Interactive data visualizations.
+- Brand-wise filtering functionality.
+- Fuel-type comparison.
+- Vehicle specification analysis.
+- Premium black and red automotive dashboard theme.
+- Clear and organized dashboard layout.
+
+## 🖼️ Dashboard Preview
+
+The dashboard features a premium automotive-inspired interface with:
+
+- Black and charcoal background.
+- Red racing-style highlights.
+- Automotive graphics and speedometer elements.
+- Consistent chart alignment.
+- Easy-to-read KPI cards and visualizations.
+
+## 🏁 Conclusion
+
+The Automobile Analytics Dashboard transforms automobile data into meaningful visual insights.
+
+It helps users explore vehicle pricing, performance, engine specifications, and fuel efficiency through an interactive Power BI report.
+
+This project demonstrates practical skills in **data cleaning, data transformation, DAX calculations, data visualization, and dashboard development** using Microsoft Power BI.
+
+---
+
+<p align="center">
+
+  **🏎️ Automobile Analytics Dashboard**
+
+  *Turning Automobile Data into Meaningful Insights.*
+
+  **Developed using Microsoft Power BI**
+
+</p>
